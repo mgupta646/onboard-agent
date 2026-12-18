@@ -1,0 +1,11 @@
+customer: globex_gmbh
+display_name: Globex GmbH
+default_country: DE
+context: >-
+  German distributor. Exports come from a German-language billing platform (system: billing).
+  Amounts use European number formatting. Status values are German.
+system_priority: [billing]
+sources:
+  - {file: billing_customers.json, entity: account, system: billing}
+  - {file: rechnungen.csv, entity: invoice, system: billing}
+  - {file: contacts.jsonl, entity: contact, system: billing}

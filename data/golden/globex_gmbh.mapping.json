@@ -1,0 +1,30 @@
+{
+  "billing_customers.json": {
+    "account_id": "id",
+    "name": "company.name",
+    "domain": "company.website",
+    "phone": "contact.tel",
+    "country": "country",
+    "industry": "segment",
+    "annual_revenue_usd": null,
+    "created_on": "since"
+  },
+  "rechnungen.csv": {
+    "invoice_id": "Rechnungsnr",
+    "account_id": "Kundennr",
+    "amount": "Betrag",
+    "currency": "Waehrung",
+    "issued_on": "Rechnungsdatum",
+    "due_on": "Faellig",
+    "status": "Status"
+  },
+  "contacts.jsonl": {
+    "contact_id": "personId",
+    "account_id": "customerRef",
+    "first_name": "firstName",
+    "last_name": "lastName",
+    "email": "mail",
+    "phone": null,
+    "title": "position"
+  }
+}

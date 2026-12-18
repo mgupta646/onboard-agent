@@ -1,0 +1,40 @@
+{
+  "crm_accounts.csv": {
+    "account_id": "Account ID",
+    "name": "Account Name",
+    "domain": "Website",
+    "phone": "Phone #",
+    "country": "Billing Country",
+    "industry": "Industry",
+    "annual_revenue_usd": "Annual Revenue",
+    "created_on": "Created Date"
+  },
+  "erp_customers.xlsx": {
+    "account_id": "CUSTNO",
+    "name": "CUST_NAME",
+    "domain": "WEB",
+    "phone": "TEL",
+    "country": "CTRY",
+    "industry": null,
+    "annual_revenue_usd": "REV_K",
+    "created_on": "OPEN_DT"
+  },
+  "crm_contacts.csv": {
+    "contact_id": "Contact Id",
+    "account_id": "Account Id",
+    "first_name": "Full Name",
+    "last_name": "Full Name",
+    "email": "Email",
+    "phone": "Direct Line",
+    "title": "Job Title"
+  },
+  "erp_invoices.xlsx": {
+    "invoice_id": "Inv No",
+    "account_id": "Cust",
+    "amount": "Amt",
+    "currency": "Ccy",
+    "issued_on": "Inv Dt",
+    "due_on": "Due Dt",
+    "status": "Stat"
+  }
+}

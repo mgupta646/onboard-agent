@@ -1,0 +1,103 @@
+Contact Id,Account Id,Full Name,Email,Direct Line,Job Title
+003C00000,001A00000,"Rossi, Nora",NORA.ROSSI@INITECH.COM,(646) 866-1791 x38,Procurement Lead
+003C00001,001A00000,"Patel, Ava",AVA.PATEL@INITECH.COM,+1 646 866-1791,Ops Director
+003C00002,001A00000,Lucas Johansson, lucas.johansson@initech.com ,(646) 866-1791,CFO
+003C00003,001A00001,Kenji Garcia,not-an-email,6174191614,Ops Director
+003C00004,001A00001,"Kim, Mateo",mateo.kim@globex.io,617-419-1614,AP Manager
+003C00005,001A00001,Lucas Johansson, lucas.johansson@globex.io ,6174191614,CFO
+003C00006,001A00002,Elena Rossi,ELENA.ROSSI@UMBRELLA.COM,(212) 779-3028,Controller
+003C00007,001A00002,"Rossi, Ravi",ravi.rossi@umbrella.com,212-779-3028,Controller
+003C00008,001A00003,"Nguyen, Kenji", kenji.nguyen@stark.io ,415.247.3181,CFO
+003C00009,001A99999,Mateo Garcia,MATEO.GARCIA@STARK.IO,415.247.3181,VP Finance
+003C00010,001A00004,Priya Kowalski, priya.kowalski@wayne.com ,512.898.3961,CFO
+003C00011,001A00004,Chloe Chen,chloe.chen@wayne.com,+1 512 898-3961,Controller
+003C00012,001A00004,"Gupta, Arjun",arjun.gupta@wayne.com,5128983961,Ops Director
+003C00013,001A00005,"Chen, Omar",omar.chen@wonka.com,(617) 261-4374,VP Finance
+003C00014,001A00005,"Kim, Hana",HANA.KIM@WONKA.COM,1-617-261-4374,IT Manager
+003C00015,001A00006,"Brown, Elena",ELENA.BROWN@HOOLI.COM,(646) 570-5911,Ops Director
+003C00016,001A00007,"Brown, Sofia",sofia.brown@vandelay.com,+1 617 706-6627,Ops Director
+003C00017,001A00007,"Patel, Ravi",ravi.patel@vandelay.com,(617) 706-6627 x90,CFO
+003C00018,001A00008,"Garcia, Elena",elena.garcia@cyberdyne.com,+1 312 355-9011,Controller
+003C00019,001A00009,"Dubois, Noah",NOAH.DUBOIS@SOYLENT.COM,+1 512 521-6572,Procurement Lead
+003C00020,001A00009,"Okafor, Liam",LIAM.OKAFOR@SOYLENT.COM,(512) 521-6572,Ops Director
+003C00021,001A00009,Diego Kim,diego.kim@soylent.com,512-521-6572,Ops Director
+003C00022,001A00010,"Okafor, Elena",ELENA.OKAFOR@TYRELL.COM,312-685-2064,Controller
+003C00023,001A00010,Ava Silva, ava.silva@tyrell.com ,+1 312 685-2064,IT Manager
+003C00024,001A00011,Chloe Brown, chloe.brown@massivedynamic.com ,312-933-7320,IT Manager
+003C00025,001A00011,"Sato, Arjun",arjun.sato@massivedynamic.com,(312) 933-7320,CFO
+003C00026,001A00012,Felix Chen,FELIX.CHEN@PIEDPIPER.IO,(212) 423-5709,AP Manager
+003C00027,001A00012,Diego Kim,diego.kim@piedpiper.io,212-423-5709,Ops Director
+003C00028,001A00012,Chloe Muller,chloe.muller@piedpiper.io,212-423-5709,Procurement Lead
+003C00029,001A00013,Lucas Lopez,LUCAS.LOPEZ@APERTURE.IO,+1 646 611-5552,Procurement Lead
+003C00030,001A00013,"Brown, Hana", hana.brown@aperture.io ,646.611.5552,CFO
+003C00031,001A00013,Lucas Muller,lucas.muller@aperture.io,+1 646 611-5552,Procurement Lead
+003C00032,001A00014,"Kim, Zara",ZARA.KIM@BLACKMESA.COM,1-312-899-7233,Procurement Lead
+003C00033,001A00015,Mia Haddad,mia.haddad@gringotts.com,212-696-3987,IT Manager
+003C00034,001A00016,Chloe Brown,CHLOE.BROWN@MONARCH.COM,(617) 526-3056,VP Finance
+003C00035,001A00017,Diego Novak,diego.novak@oscorp.com,1-646-306-8889,IT Manager
+003C00036,001A00018,"Dubois, Chloe", chloe.dubois@prestigeworldwide.com ,(312) 815-1861,Ops Director
+003C00037,001A00019,Diego Brown,diego.brown@sterlingcooper.com,+1 212 412-7164,Controller
+003C00038,001A00019,"Rossi, Liam",liam.rossi@sterlingcooper.com,2124127164,Ops Director
+003C00039,001A00019,"Patel, Sofia",SOFIA.PATEL@STERLINGCOOPER.COM,+1 212 412-7164,Controller
+003C00040,001A00020,Kenji Kim,kenji.kim@dundermifflin.io,1-512-699-8634,CFO
+003C00041,001A00020,Noah Kowalski,NOAH.KOWALSKI@DUNDERMIFFLIN.IO,1-512-699-8634,Controller
+003C00042,001A00020,Felix Kim,FELIX.KIM@DUNDERMIFFLIN.IO,+1 512 699-8634,CFO
+003C00043,001A00021,Kenji Kowalski,KENJI.KOWALSKI@BLUTH.COM,+1 206 471-8841,CFO
+003C00044,001A00021,"Patel, Mateo", mateo.patel@bluth.com ,206-471-8841,Ops Director
+003C00045,001A00022,"Patel, Sofia",sofia.patel@nakatomi.io,(617) 227-9652,IT Manager
+003C00046,001A00022,"Schmidt, Noah",NOAH.SCHMIDT@NAKATOMI.IO,617.227.9652,VP Finance
+003C00047,001A00023,"Smith, Felix",felix.smith@weyland.com,1-415-564-4650,AP Manager
+003C00048,001A00024,Ines Muller,INES.MULLER@ZORG.COM,512.399.4922,Procurement Lead
+003C00049,001A00024,Arjun Kim,ARJUN.KIM@ZORG.COM,(512) 399-4922 x72,IT Manager
+003C00050,001A00024,Sofia Silva,sofia.silva@zorg.com,+1 512 399-4922,VP Finance
+003C00051,001A00025,Elena Kim, elena.kim@acmerockets.com ,1-212-228-5577,CFO
+003C00052,001A00025,"Rossi, Diego",diego.rossi@acmerockets.com,212.228.5577,VP Finance
+003C00053,001A00025,Elena Gupta,ELENA.GUPTA@ACMEROCKETS.COM,(212) 228-5577,Controller
+003C00054,001A00026,Sofia Garcia, sofia.garcia@bluesun.com ,(206) 557-6974,CFO
+003C00055,001A00027,"Lopez, Chloe", chloe.lopez@duff.com ,+1 646 839-1031,Procurement Lead
+003C00056,001A00027,"Kowalski, Lucas", lucas.kowalski@duff.com ,646-839-1031,Procurement Lead
+003C00057,001A00027,Chloe Muller,chloe.muller@duff.com,646-839-1031,CFO
+003C00058,001A00028,"Dubois, Chloe",chloe.dubois@kramerica.io,646-928-4265,VP Finance
+003C00059,001A00029,"Brown, Priya",PRIYA.BROWN@LACUNA.COM,(206) 605-8588 x21,CFO
+003C00060,001A00030,Ines Garcia, ines.garcia@virtucon.com ,(212) 354-8624,Ops Director
+003C00061,001A00030,Zara Gupta,zara.gupta@virtucon.com,212-354-8624,Ops Director
+003C00062,001A00030,Priya Patel, priya.patel@virtucon.com ,(212) 354-8624 x98,VP Finance
+003C00063,001A00031,"Johansson, Priya",priya.johansson@genco.com,(415) 221-1233 x97,Ops Director
+003C00064,001A00032,"Brown, Noah",noah.brown@krusty.io,1-415-499-9211,AP Manager
+003C00065,001A00033,"Okafor, Priya",priya.okafor@paperstreet.com,+1 212 957-6796,Procurement Lead
+003C00066,001A00033,"Sato, Ines",INES.SATO@PAPERSTREET.COM,212.957.6796,Controller
+003C00067,001A00034,"Okafor, Arjun",ARJUN.OKAFOR@REKALL.COM,(617) 722-1306 x31,IT Manager
+003C00068,001A00034,Hana Nguyen, hana.nguyen@rekall.com ,(617) 722-1306 x56,CFO
+003C00069,001A00035,Ines Novak,INES.NOVAK@SPACELY.COM,6468332971,IT Manager
+003C00070,001A00035,"Brown, Elena",ELENA.BROWN@SPACELY.COM,1-646-833-2971,Controller
+003C00071,001A00035,Omar Chen,OMAR.CHEN@SPACELY.COM,646.833.2971,Procurement Lead
+003C00072,001A00036,"Silva, Liam",LIAM.SILVA@COGSWELL.COM,(512) 995-2738 x91,Procurement Lead
+003C00073,001A00036,Zara Patel,zara.patel@cogswell.com,+1 512 995-2738,Procurement Lead
+003C00074,001A00036,"Kowalski, Mateo",mateo.kowalski@cogswell.com,512-995-2738,Controller
+003C00075,001A00037,Liam Patel,liam.patel@gekko.com,+1 617 663-1456,AP Manager
+003C00076,001A00037,"Gupta, Mia", mia.gupta@gekko.com ,617-663-1456,Procurement Lead
+003C00077,001A00037,Kenji Novak,kenji.novak@gekko.com,1-617-663-1456,IT Manager
+003C00078,001A00038,Arjun Smith,arjun.smith@strickland.com,206-483-8411,VP Finance
+003C00079,001A00038,"Smith, Noah",NOAH.SMITH@STRICKLAND.COM,(206) 483-8411,VP Finance
+003C00080,001A00039,"Brown, Felix", felix.brown@benthic.com ,3127724319,CFO
+003C00081,001A00039,Lucas Muller,lucas.muller@benthic.com,1-312-772-4319,VP Finance
+003C00082,001A00039,Elena Muller,elena.muller@benthic.com,(312) 772-4319 x17,VP Finance
+003C00083,001A00040,Diego Lopez,diego.lopez@northwind.com,206.446.8017,Procurement Lead
+003C00084,001A00041,Ines Kowalski, ines.kowalski@contoso.com ,(312) 346-5146,AP Manager
+003C00085,001A00041,Liam Johansson,LIAM.JOHANSSON@CONTOSO.COM,3123465146,CFO
+003C00086,001A00041,Noah Haddad,noah.haddad@contoso.com,+1 312 346-5146,Controller
+003C00087,001A00042,"Nguyen, Liam", liam.nguyen@fabrikam.com ,(415) 883-4665 x98,AP Manager
+003C00088,001A00042,"Okafor, Liam", liam.okafor@fabrikam.com ,+1 415 883-4665,AP Manager
+003C00089,001A00042,Sofia Kim,sofia.kim@fabrikam.com,415.883.4665,IT Manager
+003C00090,001A00043,"Muller, Sofia",sofia.muller@tailspin.com,+1 312 526-2510,Procurement Lead
+003C00091,001A00043,"Schmidt, Lucas",LUCAS.SCHMIDT@TAILSPIN.COM,3125262510,VP Finance
+003C00092,001A00043,Ava Kowalski, ava.kowalski@tailspin.com ,(312) 526-2510 x49,Controller
+003C00093,001A00044,Diego Novak, diego.novak@litware.com ,646.539.9477,VP Finance
+003C00094,001A00044,Ava Nguyen, ava.nguyen@litware.com ,+1 646 539-9477,Controller
+003C00095,001A00045,Ava Patel,ava.patel@adatum.com,2122865351,Ops Director
+003C00096,001A00045,Liam Kim,liam.kim@adatum.com,(212) 286-5351 x85,AP Manager
+003C00097,001A00045,Sofia Lopez, sofia.lopez@adatum.com ,(212) 286-5351,Controller
+003C00098,001A00046,Sofia Nguyen,sofia.nguyen@proseware.com,(206) 464-7651,IT Manager
+003C00099,001A00047,Kenji Johansson,kenji.johansson@wingtip.com,(312) 258-4003 x22,IT Manager
+003C00100,001A00047,"Silva, Sofia",SOFIA.SILVA@WINGTIP.COM,+1 312 258-4003,VP Finance
+003C00101,001A00047,"Okafor, Omar",omar.okafor@wingtip.com,+1 312 258-4003,IT Manager

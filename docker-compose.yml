@@ -1,0 +1,13 @@
+services:
+  onboard-agent:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [.env]
+    environment:
+      ONBOARD_CUSTOMERS_DIR: /data/customers
+    volumes:
+      # customer data stays on the customer's disk; the container never bakes it in
+      - ./data/customers:/data/customers
+    read_only: true
+    tmpfs: [/tmp]
+    restart: unless-stopped

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onboard-agent"
+version = "0.1.0"
+description = "AI-assisted customer data onboarding: LLM schema mapping with dry-run verification, human review, entity resolution, drift detection and evals."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Mehul Gupta"}]
+dependencies = [
+  "pandas>=2.1",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pydantic>=2.5",
+  "pyyaml>=6.0",
+  "openpyxl>=3.1",
+  "httpx>=0.27",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+onboard = "onboard_agent.cli:main"
+
+[tool.setuptools]
+packages = ["onboard_agent", "onboard_agent.llm"]
+
+[tool.setuptools.package-data]
+onboard_agent = ["ui.html"]
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

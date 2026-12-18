@@ -1,0 +1,10 @@
+{
+  "erp_invoices.xlsx": {
+    "status": {
+      "P": "paid",
+      "U": "open",
+      "OD": "overdue",
+      "V": "void"
+    }
+  }
+}

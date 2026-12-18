@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>onboard-agent: mapping review</title>
+<style>
+  :root { --bg:#0f1115; --panel:#171a21; --line:#272b35; --text:#e6e8ee; --muted:#9aa1b2; --ok:#3fb68b; --warn:#e7a33e; --bad:#e5534b; --acc:#6c8cff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { display:flex; gap:12px; align-items:center; padding:14px 22px; border-bottom:1px solid var(--line); background:var(--panel); position:sticky; top:0; }
+  header h1 { font-size:16px; margin:0 12px 0 0; }
+  select, button, input { background:#0b0d11; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:7px 10px; font:inherit; }
+  button { cursor:pointer; } button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+  main { padding:18px 22px; max-width:1300px; margin:auto; }
+  .stats { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+  .stat { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px 14px; min-width:150px; }
+  .stat b { display:block; font-size:20px; }
+  .stat span { color:var(--muted); font-size:12px; }
+  h2 { font-size:14px; margin:22px 0 8px; color:var(--muted); font-weight:600; }
+  table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; color:var(--muted); font-weight:600; background:#13161c; }
+  code { background:#0b0d11; padding:1px 5px; border-radius:4px; font-size:12.5px; }
+  .chip { padding:2px 8px; border-radius:999px; font-size:12px; font-weight:600; }
+  .approved,.proposed { background:rgba(63,182,139,.15); color:var(--ok); }
+  .needs_review { background:rgba(231,163,62,.15); color:var(--warn); }
+  .rejected { background:rgba(229,83,75,.15); color:var(--bad); }
+  .why { color:var(--muted); font-size:12.5px; max-width:420px; }
+  #log { white-space:pre-wrap; background:#0b0d11; border:1px solid var(--line); border-radius:8px; padding:10px; color:var(--muted); font:12px ui-monospace,monospace; max-height:260px; overflow:auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>onboard-agent</h1>
+  <select id="customer"></select>
+  <button id="propose">Propose mapping</button>
+  <input id="reviewer" placeholder="reviewer name" value="">
+  <button id="approve">Approve</button>
+  <button id="run" class="primary">Run pipeline</button>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+  <div id="spec"></div>
+  <h2>Activity</h2>
+  <div id="log"></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const log = (msg) => { $("log").textContent = new Date().toLocaleTimeString() + "  " + msg + "\n" + $("log").textContent; };
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cust = () => $("customer").value;
+
+async function api(path, opts = {}) {
+  const r = await fetch(path, { headers: { "content-type": "application/json" }, ...opts });
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(body.detail || r.statusText);
+  return body;
+}
+
+function fmtArgs(t) {
+  const a = t.args || {};
+  if (t.name === "map_values") return "(" + Object.entries(a.mapping || {}).map(([k, v]) => `${k}:${v}`).join(", ") + ")";
+  const vals = Object.values(a).filter(v => v !== null && v !== undefined);
+  return vals.length ? "(" + vals.join(", ") + ")" : "";
+}
+function stat(label, value) { return `<div class="stat"><b>${esc(value)}</b><span>${esc(label)}</span></div>`; }
+
+async function loadSpec() {
+  try {
+    const spec = await api(`/customers/${cust()}/spec`);
+    const fields = spec.sources.flatMap(s => s.fields);
+    const review = fields.filter(f => f.status === "needs_review").length;
+    $("stats").innerHTML = stat("spec version", "v" + spec.version) + stat("status", spec.status) +
+      stat("fields mapped", fields.filter(f => f.source).length + " / " + fields.length) + stat("need review", review) +
+      stat("proposed by", spec.provider);
+    $("spec").innerHTML = spec.sources.map(s => `
+      <h2>${esc(s.file)} &rarr; ${esc(s.entity)} <span style="font-weight:400">(system ${esc(s.system)})</span></h2>
+      <table><tr><th>Status</th><th>Canonical field</th><th>Source column</th><th>Transforms</th><th>Conf.</th><th>Dry run</th><th>Rationale</th></tr>
+      ${s.fields.map(f => `<tr>
+        <td><span class="chip ${f.status}">${f.status.replace("_", " ")}</span></td>
+        <td><code>${esc(f.target)}</code></td>
+        <td>${f.source ? `<code>${esc(f.source)}</code>` : "<span class='why'>none</span>"}</td>
+        <td>${f.transforms.map(t => `<code>${esc(t.name)}${fmtArgs(t)}</code>`).join(" ")}</td>
+        <td>${(f.confidence ?? 0).toFixed(2)}</td>
+        <td>${f.sample_success_rate == null ? "-" : Math.round(f.sample_success_rate * 100) + "%"}</td>
+        <td class="why">${esc(f.rationale)}</td></tr>`).join("")}
+      </table>
+      ${s.unmapped_columns.length ? `<p class="why">Unmapped columns: ${s.unmapped_columns.map(c => `<code>${esc(c)}</code>`).join(" ")}</p>` : ""}`).join("");
+  } catch (e) { $("spec").innerHTML = `<p class="why">${esc(e.message)}</p>`; $("stats").innerHTML = ""; }
+}
+
+$("propose").onclick = async () => {
+  log("proposing...");
+  try { const r = await api(`/customers/${cust()}/propose`, { method: "POST", body: "{}" });
+        log(`spec v${r.spec_version}: ${r.needs_review.length} field(s) need review`); loadSpec(); }
+  catch (e) { log("error: " + e.message); }
+};
+$("approve").onclick = async () => {
+  const reviewer = $("reviewer").value.trim();
+  if (!reviewer) return log("enter a reviewer name first");
+  try { await api(`/customers/${cust()}/approve`, { method: "POST", body: JSON.stringify({ reviewer }) }); log("approved by " + reviewer); loadSpec(); }
+  catch (e) { log("blocked: " + e.message); }
+};
+$("run").onclick = async () => {
+  log("running...");
+  try { const r = await api(`/customers/${cust()}/run`, { method: "POST" });
+        log(`${r.status}: ${r.golden_accounts} golden accounts, ${r.duplicates_merged} merged\n` +
+            r.sources.map(s => `  ${s.file}: ${s.rows_loaded}/${s.rows_in} loaded, ${s.rows_quarantined} quarantined`).join("\n")); }
+  catch (e) { log("error: " + e.message); }
+};
+$("customer").onchange = loadSpec;
+(async () => {
+  const list = await api("/customers");
+  $("customer").innerHTML = list.map(c => `<option>${esc(c)}</option>`).join("");
+  loadSpec();
+})();
+</script>
+</body>
+</html>

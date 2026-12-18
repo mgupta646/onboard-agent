@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/>
+    </marker>
+    <style>
+      .t{font-size:14px;font-weight:700;fill:#0f172a}
+      .s{font-size:11.5px;fill:#475569}
+      .h{font-size:12px;font-weight:700;letter-spacing:.08em;fill:#64748b}
+      .l{stroke:#475569;stroke-width:1.6;fill:none;marker-end:url(#a)}
+      .rl{stroke:#c2410c;stroke-width:1.6;fill:none;stroke-dasharray:5 4;marker-end:url(#r)}
+    </style>
+  </defs>
+  <rect width="1200" height="640" rx="18" fill="#ffffff"/>
+  <text x="40" y="44" font-size="22" font-weight="800" fill="#0f172a">onboard-agent</text>
+  <text x="40" y="66" class="s">Messy customer exports in, trusted canonical data out. The LLM proposes, deterministic code verifies, a human approves.</text>
+
+  <!-- zones -->
+  <text x="40" y="104" class="h">CUSTOMER SYSTEMS</text>
+  <text x="262" y="104" class="h">PROPOSE (AGENT)</text>
+  <text x="640" y="104" class="h">GOVERN</text>
+  <text x="868" y="104" class="h">RUN (DETERMINISTIC)</text>
+
+  <!-- sources -->
+  <g>
+    <rect x="40" y="118" width="180" height="250" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="58" y="146" class="t">Raw exports</text>
+    <text x="58" y="172" class="s">Salesforce CSV (title rows,</text>
+    <text x="58" y="187" class="s">footers, mixed phones)</text>
+    <text x="58" y="211" class="s">ERP XLSX (revenue in $k,</text>
+    <text x="58" y="226" class="s">dd.mm.yyyy dates)</text>
+    <text x="58" y="250" class="s">Billing API JSON (nested,</text>
+    <text x="58" y="265" class="s">epoch timestamps)</text>
+    <text x="58" y="289" class="s">German CSV (; delimiter,</text>
+    <text x="58" y="304" class="s">1.234,56 amounts)</text>
+    <text x="58" y="328" class="s">customer.yaml: systems,</text>
+    <text x="58" y="343" class="s">priorities, context</text>
+  </g>
+
+  <!-- profiler -->
+  <rect x="262" y="118" width="170" height="92" rx="12" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="278" y="145" class="t">Loader + Profiler</text>
+  <text x="278" y="168" class="s">type inference, null and</text>
+  <text x="278" y="183" class="s">unique rates, date formats,</text>
+  <text x="278" y="198" class="s">PII masking for the LLM</text>
+
+  <!-- heuristic -->
+  <rect x="262" y="236" width="170" height="80" rx="12" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="278" y="262" class="t">Heuristic matcher</text>
+  <text x="278" y="284" class="s">synonyms x type compat,</text>
+  <text x="278" y="299" class="s">Hungarian assignment</text>
+
+  <!-- LLM -->
+  <rect x="456" y="118" width="160" height="92" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="472" y="145" class="t">LLM mapper</text>
+  <text x="472" y="168" class="s">Claude / GPT / gateway</text>
+  <text x="472" y="183" class="s">JSON-only, registry of</text>
+  <text x="472" y="198" class="s">16 safe transforms</text>
+
+  <!-- dry run -->
+  <rect x="456" y="236" width="160" height="80" rx="12" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="472" y="262" class="t">Dry-run verifier</text>
+  <text x="472" y="284" class="s">executes every proposal</text>
+  <text x="472" y="299" class="s">on the real column values</text>
+
+  <!-- review -->
+  <rect x="640" y="118" width="190" height="92" rx="12" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="656" y="145" class="t">Review queue (human)</text>
+  <text x="656" y="168" class="s">low confidence, disagreements,</text>
+  <text x="656" y="183" class="s">dry-run failures, currency</text>
+  <text x="656" y="198" class="s">mismatch. Web UI + CLI</text>
+
+  <rect x="640" y="236" width="190" height="80" rx="12" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="656" y="262" class="t">Versioned spec (YAML)</text>
+  <text x="656" y="284" class="s">approved_by, version,</text>
+  <text x="656" y="299" class="s">source fingerprint, in git</text>
+
+  <!-- pipeline -->
+  <rect x="868" y="118" width="290" height="250" rx="12" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="886" y="145" class="t">Pipeline</text>
+  <rect x="886" y="158" width="262" height="40" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <text x="898" y="183" class="s">1. Drift check (blocks on renamed columns)</text>
+  <rect x="886" y="206" width="262" height="40" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <text x="898" y="231" class="s">2. Transform + validate, quarantine bad rows</text>
+  <rect x="886" y="254" width="262" height="40" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <text x="898" y="279" class="s">3. Entity resolution across CRM + ERP</text>
+  <rect x="886" y="302" width="262" height="40" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <text x="898" y="327" class="s">4. Remap FKs to golden IDs, write lineage</text>
+
+  <!-- outputs -->
+  <rect x="868" y="400" width="138" height="96" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="884" y="427" class="t">Warehouse</text>
+  <text x="884" y="450" class="s">accounts, contacts,</text>
+  <text x="884" y="465" class="s">invoices, xref,</text>
+  <text x="884" y="480" class="s">lineage, quarantine</text>
+  <rect x="1020" y="400" width="138" height="96" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="1036" y="427" class="t">DQ report</text>
+  <text x="1036" y="450" class="s">load rate, top issues,</text>
+  <text x="1036" y="465" class="s">fill rates, merges,</text>
+  <text x="1036" y="480" class="s">drift summary</text>
+
+  <!-- evals -->
+  <rect x="262" y="400" width="568" height="96" rx="12" fill="#fefce8" stroke="#fde047"/>
+  <text x="280" y="427" class="t">Eval harness + CI gate</text>
+  <text x="280" y="450" class="s">Golden mappings and ground-truth entities for every sample customer. Tracks mapping accuracy,</text>
+  <text x="280" y="465" class="s">silent error rate (wrong AND not flagged: must be 0), entity-resolution precision/recall, load rate.</text>
+  <text x="280" y="480" class="s">Fails the build on any regression against the committed baseline.</text>
+
+  <!-- deploy strip -->
+  <rect x="40" y="530" width="1118" height="74" rx="12" fill="#0f172a"/>
+  <text x="62" y="560" font-size="14" font-weight="700" fill="#f8fafc">Deploys inside the customer's environment</text>
+  <text x="62" y="584" font-size="12" fill="#cbd5e1">Docker (read-only FS, non-root) | offline mode: no data leaves the box | LLM via customer-approved gateway URL | FastAPI + review UI | one folder per customer</text>
+
+  <!-- arrows -->
+  <path class="l" d="M220 164 H258"/>
+  <path class="l" d="M347 210 V232"/>
+  <path class="l" d="M432 164 H452"/>
+  <path class="l" d="M432 276 H452"/>
+  <path class="l" d="M536 210 V232"/>
+  <path class="rl" d="M600 236 C 640 222, 640 222, 600 210"/>
+  <text x="636" y="246" font-size="10.5" fill="#c2410c">repair</text>
+  <path class="l" d="M616 276 H636"/>
+  <path class="l" d="M735 236 V214"/>
+  <path class="l" d="M830 276 H864"/>
+  <path class="l" d="M937 368 V396"/>
+  <path class="l" d="M1089 368 V396"/>
+  <path class="l" d="M546 400 V320"/>
+</svg>

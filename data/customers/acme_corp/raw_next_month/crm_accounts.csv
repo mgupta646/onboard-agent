@@ -1,0 +1,52 @@
+Salesforce Report: All Accounts,Generated 2026-12-31 by ops@acme
+
+Account ID,Account Name,Website,Main Phone,Billing Country,Industry,Annual Revenue,Created Date,Owner
+001A00000,Initech Corp,https://www.initech.com,1-646-866-1791,USA,Financial Services,300.1M,02/06/2022,asmith
+001A00001,Globex GmbH,http://globex.io/,617-419-1614,US,Healthcare,75.1M,09/12/2020,asmith
+001A00002,Umbrella Inc.,umbrella.com,+1 212 779-3028,USA,Energy,"$2,730,000",07/26/2024,jdoe
+001A00003,Stark Ltd,http://stark.io/,4152473181,U.S.A.,Healthcare,8.7M,04/28/2019,asmith
+001A00004,Wayne GmbH,http://wayne.com/,512.898.3961,United States,Logistics,12.5M,02/04/2019,jdoe
+001A00005,,http://wonka.com/,6172614374,DE,Energy,"$300,540,000",07/10/2021,asmith
+001A00006,Hooli Ltd,https://www.hooli.com,(646) 570-5911,USA,Financial Services,8.9M,09/26/2020,asmith
+001A00007,Vandelay Inc.,vandelay.com,617-706-6627,Deutschland,Retail,5.2M,09/28/2023,asmith
+001A00008,Cyberdyne Ltd,https://www.cyberdyne.com,(312) 355-9011,GB,Manufacturing,6.0M,04/04/2024,jdoe
+001A00009,Soylent GmbH,http://soylent.com/,512-521-6572,US,Logistics,"$120,740,000",02/12/2023,asmith
+001A00010,Tyrell Inc.,tyrell.com,3126852064,United States,Energy,25.8M,06/25/2024,jdoe
+001A00010,Massive Dynamic Group,http://massivedynamic.com/,3129337320,U.S.A.,Manufacturing,"120,450,000",11/20/2019,asmith
+001A00012,Pied Piper GmbH,https://www.piedpiper.io,212.423.5709,USA,Energy,"$12,500,000",05/21/2022,jdoe
+001A00013,Aperture Ltd,http://aperture.io/,646-611-5552,U.S.A.,Financial Services,"75,700,000",02/14/2021,asmith
+001A00014,Black Mesa Group,https://www.blackmesa.com,3128997233,US,Software,"$5,220,000",09/12/2019,jdoe
+001A00015,Gringotts LLC,http://gringotts.com/,2126963987,USA,Retail,"$2,180,000",09/13/2022,jdoe
+001A00016,Monarch GmbH,http://monarch.com/,+1 617 526-3056,IN,Logistics,2.6M,04/09/2024,jdoe
+001A00017,Oscorp Ltd,http://oscorp.com/,call reception,GB,Manufacturing,12.1M,05/05/2020,jdoe
+001A00018,Prestige Worldwide Ltd,https://www.prestigeworldwide.com,312-815-1861,United States,Manufacturing,"8,680,000",02/20/2019,jdoe
+001A00019,Sterling Cooper Corp,sterlingcooper.com,(212) 412-7164,USA,Energy,25.4M,01/31/2022,asmith
+001A00020,Dunder Mifflin Ltd,dundermifflin.io,5126998634,DE,Healthcare,"25,100,000",08/14/2019,jdoe
+001A00021,Bluth Inc.,bluth.com,206-471-8841,United States,Logistics,2.3M,12/04/2023,asmith
+001A00022,Nakatomi Corp,https://www.nakatomi.io,(617) 227-9652,U.S.A.,Energy,"$5,890,000",12/05/2020,asmith
+001A00023,Weyland GmbH,weyland.com,(415) 564-4650,IN,Logistics,"300,420,000",07/02/2020,jdoe
+001A00024,Zorg GmbH,zorg.com,512.399.4922,United Kingdom,Energy,12.2M,10/22/2023,jdoe
+001A00025,Acme Rockets Ltd,https://www.acmerockets.com,2122285577,DE,Retail,"12,880,000",11/11/2021,asmith
+001A00026,Blue Sun Ltd,bluesun.com,1-206-557-6974,US,Software,"$5,290,000",04/10/2023,asmith
+001A00027,Duff LLC,http://duff.com/,646.839.1031,Deutschland,Energy,"40,820,000",12/14/2018,jdoe
+001A00028,Kramerica Group,kramerica.io,646.928.4265,Germany,Software,"75,810,000",09/23/2021,asmith
+001A00029,Lacuna Inc.,http://lacuna.com/,206-605-8588,UK,Energy,5.9M,10/13/2019,asmith
+001A00030,Virtucon LLC,https://www.virtucon.com,+1 212 354-8624,U.S.A.,Logistics,"120,840,000",12/06/2021,jdoe
+001A00031,Genco LLC,https://www.genco.com,(415) 221-1233,US,Logistics,"8,550,000",03/08/2020,asmith
+001A00032,Krusty LLC,krusty.io,415.499.9211,United States,Financial Services,40.3M,02/08/2024,asmith
+001A00033,Paper Street Ltd,paperstreet.com,+1 212 957-6796,Germany,Energy,"300,530,000",08/17/2023,jdoe
+001A00034,Rekall LLC,rekall.com,(617) 722-1306,Deutschland,Financial Services,"8,770,000",01/17/2018,jdoe
+001A00035,Spacely LLC,spacely.com,+1 646 833-2971,India,Manufacturing,"$40,870,000",10/25/2023,asmith
+001A00036,Cogswell GmbH,http://cogswell.com/,5129952738,India,Manufacturing,"$12,240,000",02/08/2021,jdoe
+001A00037,Gekko Inc.,gekko.com,1-617-663-1456,US,Healthcare,"$40,780,000",09/02/2023,asmith
+001A00038,Strickland GmbH,strickland.com,(206) 483-8411,IN,Logistics,120.6M,10/11/2020,asmith
+001A00039,Benthic Group,http://benthic.com/,3127724319,Germany,Software,"$75,150,000",05/27/2022,asmith
+001A00040,Northwind Ltd,http://northwind.com/,206-446-8017,USA,Software,25.1M,09/25/2019,jdoe
+001A00041,Contoso Group,contoso.com,(312) 346-5146,USA,Healthcare,"$12,950,000",01/21/2019,asmith
+001A00042,Fabrikam Ltd,fabrikam.com,+1 415 883-4665,US,Energy,"75,650,000",07/13/2022,jdoe
+001A00043,Tailspin Corp,tailspin.com,+1 312 526-2510,U.S.A.,Manufacturing,40.7M,02/22/2023,jdoe
+001A00044,Litware Ltd,https://www.litware.com,646-539-9477,CA,Retail,"$300,080,000",04/08/2019,jdoe
+001A00045,Adatum LLC,https://www.adatum.com,212.286.5351,United States,Manufacturing,"$8,340,000",06/15/2019,jdoe
+001A00046,Proseware Ltd,http://proseware.com/,1-206-464-7651,USA,Logistics,"300,730,000",07/19/2023,asmith
+001A00047,Wingtip Group,wingtip.com,312-258-4003,United Kingdom,Manufacturing,25.0M,12/29/2018,asmith
+Total,48

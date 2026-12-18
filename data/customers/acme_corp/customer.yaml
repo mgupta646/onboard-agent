@@ -1,0 +1,13 @@
+customer: acme_corp
+display_name: Acme Corp
+default_country: US
+context: >-
+  US mid-market manufacturer. Accounts and contacts live in Salesforce (system: crm).
+  Billing runs on a legacy ERP (system: erp) whose revenue column is in thousands of USD.
+system_priority: [crm, erp]
+match_threshold: 0.8
+sources:
+  - {file: crm_accounts.csv, entity: account, system: crm}
+  - {file: erp_customers.xlsx, entity: account, system: erp}
+  - {file: crm_contacts.csv, entity: contact, system: crm}
+  - {file: erp_invoices.xlsx, entity: invoice, system: erp}

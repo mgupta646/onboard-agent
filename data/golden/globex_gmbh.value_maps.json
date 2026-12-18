@@ -1,0 +1,10 @@
+{
+  "rechnungen.csv": {
+    "status": {
+      "bezahlt": "paid",
+      "offen": "open",
+      "überfällig": "overdue",
+      "storniert": "void"
+    }
+  }
+}

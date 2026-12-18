@@ -1,0 +1,500 @@
+{
+ "meta": {
+  "exported": "2026-12-01",
+  "page": 1
+ },
+ "data": {
+  "customers": [
+   {
+    "id": "K-1000",
+    "company": {
+     "name": "Dunder Mifflin Ltd.",
+     "website": "dundermifflin.io"
+    },
+    "contact": {
+     "tel": "+49 30 1481788"
+    },
+    "country": "Germany",
+    "revenue_eur": "25.100.000,00",
+    "since": 1565740800,
+    "segment": "Healthcare"
+   },
+   {
+    "id": "K-1001",
+    "company": {
+     "name": "Bluth Incorporated",
+     "website": "bluth.com"
+    },
+    "contact": {
+     "tel": "+49 30 3433867"
+    },
+    "country": "DE",
+    "revenue_eur": "2.260.000,00",
+    "since": 1701648000,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1002",
+    "company": {
+     "name": "Nakatomi Corp.",
+     "website": "nakatomi.io"
+    },
+    "contact": {
+     "tel": "+49 30 1251664"
+    },
+    "country": "DE",
+    "revenue_eur": "5.890.000,00",
+    "since": 1607126400,
+    "segment": "Energy"
+   },
+   {
+    "id": "K-1003",
+    "company": {
+     "name": "Weyland Gmbh",
+     "website": "weyland.com"
+    },
+    "contact": {
+     "tel": "+49 30 2443460"
+    },
+    "country": "Germany",
+    "revenue_eur": "300.420.000,00",
+    "since": 1593648000,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1004",
+    "company": {
+     "name": "Zorg Gmbh",
+     "website": "zorg.com"
+    },
+    "contact": {
+     "tel": "+49 30 3970359"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "12.250.000,00",
+    "since": 1697932800,
+    "segment": "Energy"
+   },
+   {
+    "id": "K-1005",
+    "company": {
+     "name": "Acme Rockets Ltd.",
+     "website": "acmerockets.com"
+    },
+    "contact": {
+     "tel": "+49 30 6386109"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "12.880.000,00",
+    "since": 1636588800,
+    "segment": "Retail"
+   },
+   {
+    "id": "K-1006",
+    "company": {
+     "name": "Blue Sun Ltd.",
+     "website": "bluesun.com"
+    },
+    "contact": {
+     "tel": "+49 30 2828067"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "5.290.000,00",
+    "since": 1681084800,
+    "segment": "Software"
+   },
+   {
+    "id": "K-1007",
+    "company": {
+     "name": "Duff llc",
+     "website": "duff.com"
+    },
+    "contact": {
+     "tel": "+49 30 7064665"
+    },
+    "country": "Germany",
+    "revenue_eur": "40.820.000,00",
+    "since": 1544745600,
+    "segment": "Energy"
+   },
+   {
+    "id": "K-1008",
+    "company": {
+     "name": "Kramerica Grp",
+     "website": "kramerica.io"
+    },
+    "contact": {
+     "tel": "+49 30 5982139"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "75.810.000,00",
+    "since": 1632355200,
+    "segment": "Software"
+   },
+   {
+    "id": "K-1009",
+    "company": {
+     "name": "Lacuna Incorporated",
+     "website": "lacuna.com"
+    },
+    "contact": {
+     "tel": "+49 30 2105802"
+    },
+    "country": "Germany",
+    "revenue_eur": "5.920.000,00",
+    "since": 1570924800,
+    "segment": "Energy"
+   },
+   {
+    "id": "K-1010",
+    "company": {
+     "name": "Virtucon llc",
+     "website": "virtucon.com"
+    },
+    "contact": {
+     "tel": "+49 30 6222286"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "120.840.000,00",
+    "since": 1638748800,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1011",
+    "company": {
+     "name": "Genco llc",
+     "website": "genco.com"
+    },
+    "contact": {
+     "tel": "+49 30 4798778"
+    },
+    "country": "DE",
+    "revenue_eur": "8.550.000,00",
+    "since": 1583625600,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1012",
+    "company": {
+     "name": "Krusty llc",
+     "website": "krusty.io"
+    },
+    "contact": {
+     "tel": "+49 30 3116153"
+    },
+    "country": "Germany",
+    "revenue_eur": "40.330.000,00",
+    "since": 1707350400,
+    "segment": "Financial Services"
+   },
+   {
+    "id": "K-1013",
+    "company": {
+     "name": "Paper Street Ltd.",
+     "website": "paperstreet.com"
+    },
+    "contact": {
+     "tel": "+49 30 7693652"
+    },
+    "country": "DE",
+    "revenue_eur": "300.530.000,00",
+    "since": 1692230400,
+    "segment": "Energy"
+   },
+   {
+    "id": "K-1014",
+    "company": {
+     "name": "Rekall llc",
+     "website": "rekall.com"
+    },
+    "contact": {
+     "tel": "+49 30 6970983"
+    },
+    "country": "DE",
+    "revenue_eur": "8.770.000,00",
+    "since": 1516147200,
+    "segment": "Financial Services"
+   },
+   {
+    "id": "K-1015",
+    "company": {
+     "name": "Spacely llc",
+     "website": "spacely.com"
+    },
+    "contact": {
+     "tel": "+49 30 8792420"
+    },
+    "country": "Germany",
+    "revenue_eur": "40.870.000,00",
+    "since": 1698192000,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1016",
+    "company": {
+     "name": "Cogswell Gmbh",
+     "website": "cogswell.com"
+    },
+    "contact": {
+     "tel": "+49 30 3217408"
+    },
+    "country": "DE",
+    "revenue_eur": "12.240.000,00",
+    "since": 1612742400,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1017",
+    "company": {
+     "name": "Gekko Incorporated",
+     "website": "gekko.com"
+    },
+    "contact": {
+     "tel": "+49 30 3959390"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "40.780.000,00",
+    "since": 1693612800,
+    "segment": "Healthcare"
+   },
+   {
+    "id": "K-1018",
+    "company": {
+     "name": "Strickland Gmbh",
+     "website": "strickland.com"
+    },
+    "contact": {
+     "tel": "+49 30 7150222"
+    },
+    "country": "Germany",
+    "revenue_eur": "120.640.000,00",
+    "since": 1602374400,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1019",
+    "company": {
+     "name": "Benthic Grp",
+     "website": "benthic.com"
+    },
+    "contact": {
+     "tel": "+49 30 6896001"
+    },
+    "country": "DE",
+    "revenue_eur": "75.150.000,00",
+    "since": 1653609600,
+    "segment": "Software"
+   },
+   {
+    "id": "K-1020",
+    "company": {
+     "name": "Northwind Ltd.",
+     "website": "northwind.com"
+    },
+    "contact": {
+     "tel": "+49 30 1423852"
+    },
+    "country": "Germany",
+    "revenue_eur": "25.150.000,00",
+    "since": 1569369600,
+    "segment": "Software"
+   },
+   {
+    "id": "K-1021",
+    "company": {
+     "name": "Contoso Grp",
+     "website": "contoso.com"
+    },
+    "contact": {
+     "tel": "+49 30 8760833"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "12.950.000,00",
+    "since": 1548028800,
+    "segment": "Healthcare"
+   },
+   {
+    "id": "K-1022",
+    "company": {
+     "name": "Fabrikam Ltd.",
+     "website": "fabrikam.com"
+    },
+    "contact": {
+     "tel": "+49 30 7719720"
+    },
+    "country": "DE",
+    "revenue_eur": "75.650.000,00",
+    "since": 1657670400,
+    "segment": "Energy"
+   },
+   {
+    "id": "K-1023",
+    "company": {
+     "name": "Tailspin Corp.",
+     "website": "tailspin.com"
+    },
+    "contact": {
+     "tel": "+49 30 2639098"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "40.700.000,00",
+    "since": 1677024000,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1024",
+    "company": {
+     "name": "Litware Ltd.",
+     "website": "litware.com"
+    },
+    "contact": {
+     "tel": "+49 30 5890163"
+    },
+    "country": "Deutschland",
+    "revenue_eur": "300.080.000,00",
+    "since": 1554681600,
+    "segment": "Retail"
+   },
+   {
+    "id": "K-1025",
+    "company": {
+     "name": "Adatum llc",
+     "website": "adatum.com"
+    },
+    "contact": {
+     "tel": "+49 30 5544750"
+    },
+    "country": "Germany",
+    "revenue_eur": "8.340.000,00",
+    "since": 1560556800,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1026",
+    "company": {
+     "name": "Proseware Ltd.",
+     "website": "proseware.com"
+    },
+    "contact": {
+     "tel": "+49 30 4677429"
+    },
+    "country": "Germany",
+    "revenue_eur": "300.730.000,00",
+    "since": 1689724800,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1027",
+    "company": {
+     "name": "Wingtip Grp",
+     "website": "wingtip.com"
+    },
+    "contact": {
+     "tel": "+49 30 1678669"
+    },
+    "country": "DE",
+    "revenue_eur": "25.020.000,00",
+    "since": 1546041600,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1028",
+    "company": {
+     "name": "Lucerne Corp.",
+     "website": "lucerne.io"
+    },
+    "contact": {
+     "tel": "+49 30 1671064"
+    },
+    "country": "Germany",
+    "revenue_eur": "5.580.000,00",
+    "since": 1518825600,
+    "segment": "Financial Services"
+   },
+   {
+    "id": "K-1029",
+    "company": {
+     "name": "Woodgrove Corp.",
+     "website": "woodgrove.com"
+    },
+    "contact": {
+     "tel": "+49 30 3718128"
+    },
+    "country": "DE",
+    "revenue_eur": "12.140.000,00",
+    "since": 1571875200,
+    "segment": "Logistics"
+   },
+   {
+    "id": "K-1030",
+    "company": {
+     "name": "Fourth Coffee Corp.",
+     "website": "fourthcoffee.io"
+    },
+    "contact": {
+     "tel": "+49 30 4323359"
+    },
+    "country": "DE",
+    "revenue_eur": "12.370.000,00",
+    "since": 1672444800,
+    "segment": "Financial Services"
+   },
+   {
+    "id": "K-1031",
+    "company": {
+     "name": "Alpine Ski Gmbh",
+     "website": "alpineski.com"
+    },
+    "contact": {
+     "tel": "+49 30 3620419"
+    },
+    "country": "DE",
+    "revenue_eur": "2.020.000,00",
+    "since": 1693699200,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1032",
+    "company": {
+     "name": "Margie Travel Gmbh",
+     "website": "margietravel.com"
+    },
+    "contact": {
+     "tel": "+49 30 1658235"
+    },
+    "country": "Germany",
+    "revenue_eur": "75.840.000,00",
+    "since": 1689897600,
+    "segment": "Manufacturing"
+   },
+   {
+    "id": "K-1033",
+    "company": {
+     "name": "Trey Research Gmbh",
+     "website": "treyresearch.com"
+    },
+    "contact": {
+     "tel": "+49 30 6216320"
+    },
+    "country": "Germany",
+    "revenue_eur": "40.250.000,00",
+    "since": 1564185600,
+    "segment": "Software"
+   },
+   {
+    "id": "K-1034",
+    "company": {
+     "name": "Coho Winery Ltd.",
+     "website": "cohowinery.com"
+    },
+    "contact": {
+     "tel": "+49 30 4014389"
+    },
+    "country": "Germany",
+    "revenue_eur": "25.550.000,00",
+    "since": 1572480000,
+    "segment": "Energy"
+   }
+  ]
+ }
+}
